@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://ssl.p.jwpcdn.com/player/v/8.22.0/jwplayer.js"></script>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+}
+
+#player{
+    width:100%;
+    aspect-ratio:16/9;
+    background:#000;
+}
+</style>
+</head>
+
+<body>
+
+<div id="player"></div>
+
+<script>
+jwplayer.key = "cLGMn8T20tGvW+0eXPhq4NNmLB57TrscPjd1IyJF84o=";
+
+const player = jwplayer("player");
+
+player.setup({
+
+    title: "BEING GAY",
+
+    image: "https://i.ibb.co/99pKsMcr/Save-Tik-co-7482831810339048712-1-1.jpg",
+
+    width: "100%",
+    aspectratio: "16:9",
+
+    primary: "html5",
+
+    preload: "metadata",
+
+    autostart: false,
+
+    mute: false,
+
+    stretching: "uniform",
+
+    playbackRateControls: true,
+
+    displaytitle: true,
+
+    displaydescription: false,
+
+    sharing: {
+        heading: "Share",
+        link: window.location.href,
+        sites: [
+            "facebook",
+            "twitter",
+            "reddit",
+            "linkedin",
+            "tumblr",
+            "pinterest",
+            "email"
+        ]
+    },
+
+    sources: [
+        {
+            file: "https://github.com/pichxleapp/VIDEOS/releases/download/gay/FDownloader.Net_AQNTtnCBF4wmBhghJqEC3yIRJu71GcoVDCaoGB7bQbgq_WauL89oGSlAJWLRLtq7Lk6XUjkX1Nbn82BoexcBB41sQ_pcze7KtWhVmhjat_Za2g_720p_.HD.mp4",
+            type: "mp4",
+            label: "480p",
+            default: true
+        },
+    ]
+
+});
+
+// Player Ready
+player.on("ready", function () {
+    console.log("JW Player Ready");
+});
+
+// Error Handler
+player.on("error", function (e) {
+    console.error("Player Error:", e);
+});
+</script>
+
+</body>
+</html>
